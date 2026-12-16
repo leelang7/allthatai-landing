@@ -120,7 +120,7 @@
         "name": "AllThatAI Projects",
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "AllThatExit — 3D 방탈출(시리즈 40+, 혼자·협동)", "url": "https://exit.allthatai.kr"},
-          {"@type": "ListItem", "position": 2, "name": "AllThatTie — 카메라가 봐주는 매듭 코치(25종, 3D 안내)"},
+          {"@type": "ListItem", "position": 2, "name": "AllThatTie — 카메라가 봐주는 매듭 코치(25종, 3D 안내)", "url": "https://allthatai.kr/allthattie/"},
           {"@type": "ListItem", "position": 3, "name": "AllThatToon — AI 웹툰·웹소설 창작 올인원", "url": "https://toon.allthatai.kr"},
           {"@type": "ListItem", "position": 4, "name": "AllThatLink — 유휴 GPU 분산 학습 중개 플랫폼", "url": "https://link.allthatai.kr"},
           {"@type": "ListItem", "position": 5, "name": "Ditto — 우리 동네 익명 인연(미니룸·AI 떠보기·결맞음)", "url": "https://ditto.allthatai.kr"},
@@ -138,7 +138,8 @@
           {"@type": "ListItem", "position": 17, "name": "Token Analyzer — AI CLI 토큰 사용량 분석", "url": "https://github.com/allthatai/Token-analyzer"},
           {"@type": "ListItem", "position": 18, "name": "AllThat Manager — 폰 안에서 도는 개인 비서"},
           {"@type": "ListItem", "position": 19, "name": "SheetMusic — AI 실시간 채보 스튜디오"},
-          {"@type": "ListItem", "position": 20, "name": "ClaimLens — 연구성과 공개 시점 특허 유예기간 진단", "url": "https://allthatai.kr/#projects"}
+          {"@type": "ListItem", "position": 20, "name": "ClaimLens — 연구성과 공개 시점 특허 유예기간 진단", "url": "https://allthatai.kr/#projects"},
+          {"@type": "ListItem", "position": 21, "name": "롤 조합 분석기 — 밴픽창 옆에서 밴·픽 추천과 양 팀 조합", "url": "https://allthatai.kr/loldraft/"}
         ]
       }
     ]
@@ -702,15 +703,17 @@
             </div>
           </a>
 
-          <!-- AllThatTie — 카메라 매듭 코치 앱. 공개 주소·스토어 등록 전이라 링크 없는 카드. 썸네일은 앱의 3D 매듭 렌더 + 아이콘 마스코트. -->
-          <div class="card slide" style="cursor:default;--c:#ff9d4d;">
+          <!-- AllThatTie — 카메라 매듭 코치 앱. 스토어 등록 전이라 안내 페이지(/allthattie/)로. 썸네일은 앱의 3D 매듭 렌더 + 아이콘 마스코트.
+               문구는 스토어 등록 글(knot-coach/native/store/listing.md) 그대로 — 카메라는 줄이 잘 보이는지 본다(단계 판정 아님). -->
+          <a class="card slide" style="--c:#ff9d4d;" href="/allthattie/"
+             onmousemove="this.style.setProperty('--mx', event.offsetX + 'px')">
             <span class="tag soon">APP · 출시 준비</span>
             <img class="card-thumb" src="/thumbs/allthattie.png" alt="AllThatTie — 카메라가 봐주는 매듭 코치" width="720" height="384" loading="lazy"/>
             <div class="sub">// CAMERA KNOT COACH</div>
             <h3>AllThatTie</h3>
             <p>
-              폰을 세워 두고 3D 안내를 따라 묶으면, <strong style="color:var(--accent);">AI가 카메라로 보며</strong> 단계마다 알려 줍니다.
-              신발끈·넥타이부터 로프·낚시·등반 매듭까지 25종 — 판정은 서버 없이 폰 안에서.
+              폰을 세워 두고 3D 안내를 보며 한 단계씩 묶으면, <strong style="color:var(--accent);">카메라가 줄을 보며</strong> 잘 보이는지 알려 줍니다.
+              신발끈·넥타이부터 로프·낚시·등반 매듭까지 25종 — 영상은 폰 밖으로 나가지 않습니다.
             </p>
             <div class="badges">
               <span class="badge hot">카메라 코칭</span>
@@ -719,10 +722,10 @@
               <span class="badge">온디바이스</span>
             </div>
             <div class="cta">
-              <span class="url">allthattie · android</span>
-              <span class="arrow">출시 준비</span>
+              <span class="url">allthatai.kr/allthattie</span>
+              <span class="arrow">→ 출시 준비</span>
             </div>
-          </div>
+          </a>
 
           <!-- AllThatToon -->
           <a class="card slide" style="--c:#5ad1ff;" href="https://toon.allthatai.kr" target="_blank" rel="noopener"
@@ -856,7 +859,7 @@
         <div class="tabs" role="tablist" aria-label="그 밖의 작업">
           <button type="button" role="tab" class="tab" id="tab-svc" aria-controls="panel-svc" aria-selected="true" data-tab="svc">서비스·앱<span>4</span></button>
           <button type="button" role="tab" class="tab" id="tab-lab" aria-controls="panel-lab" aria-selected="false" data-tab="lab">AI 연구·수상<span>5</span></button>
-          <button type="button" role="tab" class="tab" id="tab-tool" aria-controls="panel-tool" aria-selected="false" data-tab="tool">도구·채널<span>4</span></button>
+          <button type="button" role="tab" class="tab" id="tab-tool" aria-controls="panel-tool" aria-selected="false" data-tab="tool">도구·채널<span>5</span></button>
           <i class="tab-ink" aria-hidden="true"></i>
         </div>
       </div>
@@ -1161,7 +1164,7 @@
         </div>
       </div>
       <div class="panel" role="tabpanel" id="panel-tool" aria-labelledby="tab-tool" hidden>
-        <div class="xp-row" style="--n:4;">
+        <div class="xp-row" style="--n:5;">
 
           <!-- AllThatHz -->
           <article class="xp on" style="--c:#b06cff;">
@@ -1224,10 +1227,42 @@
             </div>
           </article>
 
+          <!-- 롤 조합 분석기 — 윈도우 프로그램(C:\lsc\LoLDraft, 이름 '롤 드래프트'는 가칭). 공개 전이라 안내 페이지(/loldraft/)로.
+               썸네일·안내 그림은 실제 프로그램을 시험용 가짜 클라이언트(tools/fake_lcu.py)에 붙여 찍은 것. -->
+          <article class="xp" style="--c:#c8aa6e;">
+            <img class="xp-bg" src="/thumbs/loldraft.png" alt="" width="720" height="384" loading="lazy"/>
+            <button type="button" class="xp-head" aria-expanded="false" aria-controls="xp-loldraft">
+              <span class="xp-no">03</span><span class="xp-name">롤 조합 분석기</span><span class="xp-kind">밴픽 조합 분석</span><i class="xp-dot soon"></i>
+            </button>
+            <div class="xp-body" id="xp-loldraft">
+              <div class="xp-in">
+                <div class="xp-text">
+                  <span class="tag soon">WINDOWS · 공개 준비</span>
+                  <div class="sub">// BAN · PICK · DRAFT</div>
+                  <h3>롤 조합 분석기</h3>
+                  <p>
+                    롤 클라이언트 옆에 세워 두면 <strong style="color:var(--accent);">내 전적과 라이엇 자료</strong>를 근거로
+                    무엇을 밴하고 무엇을 고를지, 양 팀 조합(포킹·돌격·받아치기)과 이니시·확정 CC 를 표 한 장으로 보여 줍니다.
+                  </p>
+                </div>
+                <div class="xp-side">
+                  <a class="xp-shot" href="/loldraft/" data-url="allthatai.kr/loldraft" tabindex="-1"><img src="/thumbs/loldraft.png" alt="롤 조합 분석기" width="720" height="384" loading="lazy"/></a>
+                  <div class="badges">
+                    <span class="badge hot">밴·픽 추천</span>
+                    <span class="badge">조합·확정 CC</span>
+                    <span class="badge">룬·아이템</span>
+                    <span class="badge">Windows</span>
+                  </div>
+                  <a class="cta" href="/loldraft/"><span class="url">allthatai.kr/loldraft</span> <span class="arrow">→ 공개 준비</span></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
           <article class="xp" style="--c:#39d0ff;">
             <img class="xp-bg" src="/thumbs/token.png" alt="" width="720" height="384" loading="lazy"/>
             <button type="button" class="xp-head" aria-expanded="false" aria-controls="xp-tokenanalyzer">
-              <span class="xp-no">03</span><span class="xp-name">Token Analyzer</span><span class="xp-kind">AI CLI 토큰 사용량 분석</span><i class="xp-dot live"></i>
+              <span class="xp-no">04</span><span class="xp-name">Token Analyzer</span><span class="xp-kind">AI CLI 토큰 사용량 분석</span><i class="xp-dot live"></i>
             </button>
             <div class="xp-body" id="xp-tokenanalyzer">
               <div class="xp-in">
@@ -1256,7 +1291,7 @@
           <article class="xp" style="--c:#a78bfa;">
             <img class="xp-bg" src="/thumbs/sheetmusic.png" alt="" width="720" height="384" loading="lazy"/>
             <button type="button" class="xp-head" aria-expanded="false" aria-controls="xp-sheetmusic">
-              <span class="xp-no">04</span><span class="xp-name">SheetMusic</span><span class="xp-kind">AI 실시간 채보 스튜디오</span><i class="xp-dot soon"></i>
+              <span class="xp-no">05</span><span class="xp-name">SheetMusic</span><span class="xp-kind">AI 실시간 채보 스튜디오</span><i class="xp-dot soon"></i>
             </button>
             <div class="xp-body" id="xp-sheetmusic">
               <div class="xp-in">

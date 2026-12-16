@@ -1,10 +1,12 @@
-/* AllThatKey / AllThatHit 안내 페이지 공통 스타일. 그림이 먼저, 글은 한 줄. */
+/* AllThatKey / AllThatHit / AllThatTie / 롤 조합 분석기 안내 페이지 공통 스타일. 그림이 먼저, 글은 한 줄. */
 :root {
   --bg: #0e1319; --card: #161d26; --card2: #1c2530; --line: #26313d;
   --ink: #f4f7fa; --soft: #a3afbc; --faint: #6f7c8a;
   --accent: #4f8dff; --accent-ink: #ffffff; --ok: #3ec27a;
 }
 .hit { --accent: #f2a93b; --accent-ink: #1a1200; }
+.tie { --accent: #ff9d4d; --accent-ink: #1a0d00; }
+.lol { --accent: #c8aa6e; --accent-ink: #14100a; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
@@ -27,6 +29,7 @@ img { max-width: 100%; display: block; }
   background: var(--accent); color: var(--accent-ink); font-weight: 800; font-size: 18px;
 }
 .btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); font-weight: 700; }
+.btn.wait { background: var(--card); color: var(--soft); border: 1px dashed var(--line); font-weight: 700; font-size: 16px; cursor: default; }
 .btn svg { width: 22px; height: 22px; }
 
 /* 목차 칩 */

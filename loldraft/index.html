@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>롤 조합 분석기 — 밴픽창 옆에서 밴·픽·조합</title>
+<meta name="description" content="롤 클라이언트 옆에 세워 두면 내 전적과 라이엇 자료를 근거로 무엇을 밴하고 무엇을 고를지, 양 팀 조합이 어떤지 보여 줍니다.">
+<meta name="theme-color" content="#0e1319">
+<meta property="og:title" content="롤 조합 분석기 · 밴픽 30초를 표 한 장으로">
+<meta property="og:description" content="내 전적으로 밴·픽 추천, 양 팀 조합·이니시·확정 CC, 추천 룬·아이템.">
+<meta property="og:image" content="https://allthatai.kr/loldraft/img/s1.webp">
+<link rel="icon" href="/loldraft/img/icon.webp">
+<link rel="stylesheet" href="/app-pages.css">
+</head>
+<body class="lol"><main>
+
+<div class="hero">
+  <img class="icon" src="/loldraft/img/icon.webp" alt="">
+  <h1>롤 조합 분석기</h1>
+  <p>밴픽창 옆에 세워 두는 윈도우 프로그램</p>
+  <div class="cta">
+    <span class="btn wait">윈도우용 · 공개 준비 중</span>
+  </div>
+  <p class="note" style="margin-top:10px">롤 클라이언트를 켜면 저절로 붙습니다 · 픽·밴을 대신 누르지 않습니다</p>
+</div>
+
+<section>
+  <div class="shots">
+    <img src="/loldraft/img/s1.webp" alt="밴 차례 — 밴 추천과 까닭" loading="lazy">
+    <img src="/loldraft/img/s2.webp" alt="픽 차례 — 픽 추천과 양 팀 조합" loading="lazy">
+    <img src="/loldraft/img/s3.webp" alt="아이템·룬 — 클라이언트 룬 페이지 모양 그대로" loading="lazy">
+    <img src="/loldraft/img/s4.webp" alt="게임 중 — 이번 판 브리프" loading="lazy">
+  </div>
+  <p class="note">예시 화면은 시험용 가짜 판입니다. 실제 계정의 전적이 아닙니다.</p>
+</section>
+
+<section>
+  <h2>밴픽 동안 보여 주는 것</h2>
+  <div class="steps">
+    <div class="step"><div><b>밴 차례 전까지 — 밴 추천</b><span>내가 실제로 진 상대, 내 판에서 자주 밴되는 챔피언, 내 주력의 카운터, 내 라인 메타 승률·밴률 상위. 팀원이 고르려는 챔피언은 뺍니다</span></div></div>
+    <div class="step"><div><b>픽 차례 전까지 — 픽 추천</b><span>내 기록·숙련도, 상대 조합을 잡는 성향인지, 팀에 부족한 것(물리/마법 피해, 앞라인, 확정 CC, 강제 이니시), 맞라인 예상 상대와의 승률</span></div></div>
+    <div class="step"><div><b>밴픽 내내 — 브리프</b><span>우리·상대를 표 한 장으로: 조합 성향(포킹·돌격·받아치기), 이니시 수, 확정 CC 챔피언 수, 앞라인, 주 피해, 맞라인</span></div></div>
+    <div class="step"><div><b>게임 중 — 이번 판 브리프</b><span>양 팀 구성과 같은 표, 주의·유리, 맞라인 상대와의 내 기록. 게임 도중에 켜도 나옵니다</span></div></div>
+  </div>
+</section>
+
+<section>
+  <h2>아이템·룬</h2>
+  <p class="lead">챔피언을 올려 두기만 해도 추천 룬·주문·핵심 아이템·시작 아이템·신발·스킬 순서가 뜹니다(OP.GG 랭크 통계). 룬은 클라이언트 룬 페이지와 같은 자리에 그립니다.</p>
+</section>
+
+<section>
+  <h2>근거로 쓰는 자료</h2>
+  <div class="tiles">
+    <div class="tile"><b>내 전적</b><span>롤 클라이언트에서 읽어 내 PC 에 쌓습니다</span></div>
+    <div class="tile"><b>라이엇 자료</b><span>클라이언트에 든 챔피언 특성·포지션별 픽률</span></div>
+    <div class="tile"><b>OP.GG 통계</b><span>메타 승률·밴률·상성·추천 빌드</span></div>
+    <div class="tile"><b>확정 CC 표</b><span>기술 설명의 상태 효과 표시에서 만든 표</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>하지 않는 일</h2>
+  <details open><summary>픽·밴을 대신 누르지 않습니다</summary><div>
+    <p>클라이언트에는 읽기 요청만 보냅니다.</p>
+  </div></details>
+  <details><summary>가려진 정보를 들추지 않습니다</summary><div>
+    <p>상대·팀원의 이름과 전적을 들추지 않습니다. 다른 사람의 이름은 저장하지 않습니다.</p>
+  </div></details>
+  <details><summary>전적·계정 정보를 PC 밖으로 보내지 않습니다</summary><div>
+    <p>OP.GG 에 보내는 것은 챔피언 이름과 포지션뿐입니다.</p>
+  </div></details>
+  <details><summary>칼바람·아레나에서는</summary><div>
+    <p>팀 구성만 보여 주고 추천·조합 평가는 내지 않습니다. 협곡 전적·협곡 통계 기준이라 맞지 않기 때문입니다.</p>
+  </div></details>
+</section>
+
+<footer>
+  <nav>
+    <a href="mailto:leescvsir@gmail.com?subject=%EB%A1%A4%20%EC%A1%B0%ED%95%A9%20%EB%B6%84%EC%84%9D%EA%B8%B0">문의</a>
+    <a href="/">AllThatAI</a>
+  </nav>
+  롤 조합 분석기는 Riot Games가 보증하거나 후원하지 않으며, Riot Games 또는 리그 오브 레전드의 제작·관리에 공식적으로 관여한 사람의 견해를 반영하지 않습니다. League of Legends 및 Riot Games는 Riot Games, Inc.의 상표 또는 등록 상표입니다.
+</footer>
+
+</main></body>
+</html>
