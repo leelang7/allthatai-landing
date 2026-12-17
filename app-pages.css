@@ -1,4 +1,4 @@
-/* AllThatKey / AllThatHit / AllThatTie / 롤 조합 분석기 안내 페이지 공통 스타일. 그림이 먼저, 글은 한 줄. */
+/* AllThatKey / AllThatHit / AllThatTie / 롤 조합 분석기 / 강호행 안내 페이지 공통 스타일. 그림이 먼저, 글은 한 줄. */
 :root {
   --bg: #0e1319; --card: #161d26; --card2: #1c2530; --line: #26313d;
   --ink: #f4f7fa; --soft: #a3afbc; --faint: #6f7c8a;
@@ -7,6 +7,7 @@
 .hit { --accent: #f2a93b; --accent-ink: #1a1200; }
 .tie { --accent: #ff9d4d; --accent-ink: #1a0d00; }
 .lol { --accent: #c8aa6e; --accent-ink: #14100a; }
+.gh { --accent: #d2453a; --accent-ink: #ffffff; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
@@ -46,6 +47,7 @@ h2 { font-size: 22px; margin: 0 0 14px; letter-spacing: -.3px; }
 .shots::-webkit-scrollbar { display: none; }
 .shots img { flex: none; width: 62%; max-width: 240px; border-radius: 18px; scroll-snap-align: center; border: 1px solid var(--line); }
 .shots.watch img { width: 44%; max-width: 190px; border-radius: 50%; }
+.shots.wide img { width: 88%; max-width: 560px; border-radius: 14px; }
 
 /* 아이콘 칸 */
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
