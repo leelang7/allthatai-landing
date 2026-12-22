@@ -66,6 +66,7 @@
 
   <textarea id="text" maxlength="2000" placeholder="한 줄이면 돼요"></textarea>
   <input id="contact" maxlength="120" placeholder="답장 받을 이메일·전화 (안 적어도 돼요)" autocomplete="email">
+  <p id="diag" class="tip" style="display:none;font-size:13px;opacity:.75"></p>
   <button id="send" class="btn" type="button" disabled>보내기</button>
   <p id="err"></p>
   <p class="note" style="text-align:center">적은 연락처는 답장에만 씁니다. 메일: <a href="mailto:leescvsir@gmail.com">leescvsir@gmail.com</a></p>
@@ -107,13 +108,21 @@
   if (app === "key" || app === "hit") pick(".app", "data-app", app); else app = null;
   if (HINT[kind]) pick(".kind", "data-kind", kind); else kind = null;
   update();
+  // What the watch last saw go wrong, put in the link by the watch app (0.9.66 on).
+  // Shown before sending: nothing goes out that the customer has not seen.
+  var diag = (q.get("diag") || "").slice(0, 300);
+  if (diag) {
+    var dl = document.getElementById("diag");
+    dl.textContent = "함께 보내는 워치 기록: " + diag;
+    dl.style.display = "block";
+  }
 
   send.onclick = function () {
     if (kind !== "good" && !text.value.trim()) { err.textContent = "무엇이 그랬는지 한 줄만 적어 주세요"; text.focus(); return; }
     send.disabled = true; send.textContent = "보내는 중…";
     var body = {
       app: app, kind: kind, text: text.value.trim(), contact: document.getElementById("contact").value.trim(),
-      version: q.get("v") || "", device: q.get("d") || navigator.userAgent.slice(0, 120), from: q.get("from") || "web"
+      version: q.get("v") || "", device: q.get("d") || navigator.userAgent.slice(0, 120), from: q.get("from") || "web", diag: diag
     };
     fetch("https://allthatkey-proxy.vercel.app/v1/feedback", {
       method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body)
