@@ -26,14 +26,14 @@
   <meta property="og:type" content="website"/>
   <meta property="og:site_name" content="AllThatAI"/>
   <meta property="og:locale" content="ko_KR"/>
-  <meta property="og:image" content="https://allthatai.kr/og-image.png?v=1225"/>
+  <meta property="og:image" content="https://allthatai.kr/og-image.png?v=1226"/>
   <meta property="og:image:width" content="1200"/>
   <meta property="og:image:height" content="630"/>
   <meta property="og:image:alt" content="올댓에이아이의 앱 화면 — 방탈출, 매듭 코치, 워치 앱"/>
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content="AllThatAI · 올댓에이아이 — 직접 만들어 운영하는 AI 앱과 서비스"/>
   <meta name="twitter:description" content="방탈출 게임, 매듭 코치, 테슬라 워치 키, AI 웹툰까지. 올댓에이아이(AllThatAI)가 직접 만들어 운영하는 앱과 서비스, 그리고 All That AI 시리즈 책을 한곳에서 볼 수 있습니다."/>
-  <meta name="twitter:image" content="https://allthatai.kr/og-image.png?v=1225"/>
+  <meta name="twitter:image" content="https://allthatai.kr/og-image.png?v=1226"/>
   <meta name="theme-color" content="#0a0b0f"/>
 
   <!-- 구조화 데이터: 구글 리치 결과(사이트링크·지식 패널) 유도 -->
@@ -301,310 +301,283 @@
   </script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"/>
   <style>
-:root{--bg:#0a0b0f;--sf:#13151c;--sf2:#1a1d26;--line:#262a35;--tx:#f3f4f7;--mu:#a6adbb;--ac:#35c8ff;color-scheme:dark}
+:root{--bg:#07080c;--tx:#f5f6f9;--mu:#b3bac8;--ac:#35c8ff;color-scheme:dark}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{background:var(--bg);color:var(--tx);font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.6;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+#projects{scroll-margin-top:-60px}
+body{background:var(--bg);color:var(--tx);font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.6;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit;text-decoration:none} img,video{display:block;max-width:100%} button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-:focus-visible{outline:2px solid var(--ac);outline-offset:3px;border-radius:8px}
-.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
-h2{font-size:clamp(27px,3vw,38px);font-weight:800;letter-spacing:-.03em;line-height:1.25}
-.lead{color:var(--mu);font-size:16.5px;margin-top:8px}
-header{position:sticky;top:0;z-index:20;background:rgba(10,11,15,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;letter-spacing:-.02em}
-.logo img{width:34px;height:34px;border-radius:9px}
-nav{display:flex;gap:4px} nav a{padding:9px 13px;font-size:15px;font-weight:600;color:var(--mu);border-radius:9px;white-space:nowrap} nav a:hover{color:var(--tx);background:var(--sf)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;font-size:16px;white-space:nowrap;background:var(--tx);color:#0a0b0f;transition:transform .15s}
-.btn:hover{transform:translateY(-2px)} .btn.gh{background:rgba(255,255,255,.09);color:var(--tx)} .btn.gh:hover{background:rgba(255,255,255,.15)}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px;border-radius:8px}
+.wrap{width:100%;max-width:1360px;margin:0 auto;padding:0 40px}
+h2{font-size:clamp(32px,4vw,54px);font-weight:800;letter-spacing:-.04em;line-height:1.18}
+p{text-wrap:pretty}
 .row{display:flex;flex-wrap:wrap;gap:10px}
-/* 기기 */
-.phone{border-radius:30px;border:6px solid #23262f;background:#000;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 1px #3a3e4a}
-.phone img,.phone video{width:100%;height:100%;object-fit:cover;object-position:top}
-.watch{border-radius:50%;border:9px solid #262932;background:#000;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.65),0 0 0 1px #444955}
-.watch img{width:100%;height:100%;object-fit:cover;border-radius:50%}
-/* 첫 화면 */
-.hero{display:grid;grid-template-columns:1fr 600px;gap:32px;align-items:center;padding-top:44px;padding-bottom:64px;min-height:600px}
-.hero h1{font-size:clamp(38px,4.7vw,62px);font-weight:800;line-height:1.16;letter-spacing:-.045em}
-.hero p{color:var(--mu);font-size:18.5px;margin:22px 0 30px;max-width:27em}
-.facts{display:flex;gap:34px;margin-top:42px} .facts b{display:block;font-size:31px;font-weight:800;letter-spacing:-.03em;line-height:1.15} .facts span{font-size:14.5px;color:var(--mu)}
-.stage{position:relative;height:540px}
-.stage>*{position:absolute}
-.stage .a{width:262px;aspect-ratio:9/16;left:169px;top:16px;z-index:3}
-.stage .b{width:212px;aspect-ratio:9/16;left:8px;top:84px;z-index:1;transform:rotate(-7deg)}
-.stage .c{width:212px;aspect-ratio:9/16;right:8px;top:84px;z-index:1;transform:rotate(7deg)}
-.stage .w1{width:172px;height:172px;right:44px;bottom:0;z-index:4}
-.stage .w2{width:150px;height:150px;left:44px;bottom:8px;z-index:4}
-.stage::before{content:"";position:absolute;inset:40px 20px 0;background:radial-gradient(closest-side,rgba(53,140,255,.26),transparent);}
-/* 대표작 */
-section.wrap{padding-top:56px;padding-bottom:56px}
-.show-frame{position:relative;margin-top:26px}
-.show-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:26px}
-.show-track::-webkit-scrollbar{display:none}
-.slide{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);align-items:center;height:540px;background:var(--g);overflow:hidden;position:relative}
-.slide .t{padding:0 0 0 64px;position:relative;z-index:5}
-.slide .k{display:inline-block;font-size:15px;font-weight:700;color:var(--c)}
-.slide h3{font-size:46px;font-weight:800;letter-spacing:-.04em;line-height:1.2;margin:4px 0 14px}
-.slide p{font-size:17.5px;color:#d3d7e0;margin-bottom:28px}
-.slide .btn{padding:0 17px}.slide .row{gap:8px}p,.app span,.list span,.soon span{text-wrap:pretty}.bc-sub{text-wrap:balance}
-.art{position:relative;height:100%}
-.art>*{position:absolute}
-.art .phone{aspect-ratio:9/16}
-.a3 .phone:nth-child(1){width:222px;left:50%;margin-left:-330px;top:104px;transform:rotate(-5deg)}
-.a3 .phone:nth-child(2){width:246px;left:50%;margin-left:-103px;top:38px;z-index:2}
-.a3 .phone:nth-child(3){width:222px;left:50%;margin-left:122px;top:104px;transform:rotate(5deg)}
-.posters{display:flex;gap:14px;left:36px;top:50%;transform:translateY(-50%) rotate(-4deg)}
-.posters img{width:206px;border-radius:14px;box-shadow:0 20px 44px rgba(0,0,0,.5)} .posters img:nth-child(even){margin-top:44px}
-.browser{left:44px;width:760px;top:76px;border-radius:14px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5);background:#e7e9ef}
-.browser::before{content:"";display:block;height:30px;background:radial-gradient(circle at 18px 15px,#ff6058 5px,transparent 6px),radial-gradient(circle at 36px 15px,#ffbd2e 5px,transparent 6px),radial-gradient(circle at 54px 15px,#28c840 5px,transparent 6px),#dfe2ea}
-.car{width:560px;left:50%;margin-left:-150px;top:60px;mix-blend-mode:lighten;opacity:.75}
-.kw{width:300px;height:300px;left:50%;margin-left:-270px;top:150px;z-index:2}
-.hw1{width:340px;height:340px;left:50%;margin-left:-290px;top:70px;z-index:2}.hw2{width:250px;height:250px;left:50%;margin-left:30px;top:228px;z-index:3}
-.arrow{position:absolute;top:50%;margin-top:-24px;width:48px;height:48px;border-radius:50%;background:rgba(10,11,15,.72);display:grid;place-items:center;z-index:8;border:1px solid rgba(255,255,255,.16)}
-.arrow svg{width:20px;height:20px} .arrow:hover{background:#000}.prev{left:-24px}.next{right:-24px}
-.chips{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:16px}
-.chips button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:13px 14px;border-radius:14px;background:var(--sf);border:1px solid transparent;color:var(--mu);min-width:0;transition:.2s}
-.chips b{font-size:15px;color:var(--tx);white-space:nowrap}.chips small{font-size:13.5px;white-space:nowrap}
-.chips button:hover{background:var(--sf2)} .chips .on{border-color:var(--c);background:var(--sf2)}
-/* 더 쓰는 것 */
-.apps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
-.app{display:flex;gap:17px;padding:22px;border-radius:20px;background:var(--sf);transition:.2s}.app:hover{background:var(--sf2);transform:translateY(-3px)}
-.app img{width:68px;height:68px;border-radius:17px;flex:none}.app b{font-size:18.5px;font-weight:750;letter-spacing:-.02em;display:block}.app span{color:var(--mu);font-size:15.5px;line-height:1.5;display:block;margin-top:3px}
-.app em{font-style:normal;font-size:14px;font-weight:700;color:var(--ac);display:block;margin-top:8px}
-/* 연구 */
-.lab{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;margin-top:26px}
-.win{position:relative;border-radius:22px;overflow:hidden;min-height:380px;display:flex;align-items:flex-end;background:#111}
-.win>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.win::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 10%,rgba(6,8,12,.93) 78%)}
-.win div{position:relative;z-index:2;padding:32px}.win .k{color:#f1c56b;font-weight:700;font-size:15.5px}.win h3{font-size:32px;font-weight:800;letter-spacing:-.03em;margin:2px 0 6px}.win p{color:#d3d7e0;font-size:16.5px}
-.list{display:grid;gap:14px}.list a{background:var(--sf);border-radius:20px;padding:22px 26px;display:flex;flex-direction:column;justify-content:center;transition:.2s}.list a:hover{background:var(--sf2)}
-.list b{font-size:18.5px}.list span{color:var(--mu);font-size:15.5px}
-.soon{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}.soon a{display:flex;align-items:center;gap:22px;background:var(--sf);border-radius:20px;overflow:hidden;padding-right:22px;transition:.2s}.soon a:hover{background:var(--sf2)}
-.soon img{width:220px;height:132px;object-fit:cover;flex:none}.soon b{font-size:18.5px}.soon span{display:block;color:var(--mu);font-size:15.5px}
-/* 책 */
-.books3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
-.bookcard{background:var(--sf);border-radius:22px;padding:34px 28px 28px;display:flex;flex-direction:column}
-.bc-cover{display:block;width:206px;margin:0 auto 28px;transition:transform .25s}.bc-cover:hover{transform:translateY(-6px)}.bc-cover img{width:206px;height:300px;object-fit:cover;object-position:top;border-radius:4px 9px 9px 4px;box-shadow:0 24px 46px rgba(0,0,0,.6)}
-.bc-vol{font-size:14px;font-weight:700;color:var(--ac)}.bc-title{font-size:22px;font-weight:800;line-height:1.35;letter-spacing:-.03em;margin:4px 0 8px}.bc-sub{color:var(--mu);font-size:15.5px;margin-bottom:22px}
-.bc-cta{margin-top:auto;display:grid;gap:10px}.buyrow{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.fmt{width:48px;font-size:14px;color:var(--mu)}
-.buyrow a{font-size:14px;font-weight:650;padding:7px 11px;border-radius:9px;background:rgba(255,255,255,.08);white-space:nowrap}.buyrow a:hover{background:rgba(255,255,255,.17)}
-.bc-note{color:var(--mu);font-size:13.5px;margin-top:4px}
-footer{border-top:1px solid var(--line);margin-top:40px;padding:38px 0 60px;color:var(--mu);font-size:14px}footer .top{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15.5px;margin-bottom:18px;color:var(--tx);font-weight:600}footer a:hover{text-decoration:underline}footer .biz div{margin-top:3px}
-@media(max-width:1300px){.prev{left:8px}.next{right:8px}}
-@media(max-width:1180px){.hero{grid-template-columns:1fr;padding-top:36px;gap:20px}.stage{width:600px;max-width:100%;margin:0 auto}.slide{grid-template-columns:minmax(0,340px) minmax(0,1fr)}.slide .t{padding-left:44px}.chips{display:flex;overflow-x:auto;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chips button{flex:none}.arrow{display:none}}
-@media(max-width:980px){.slide{display:flex;flex-direction:column;height:auto;align-items:stretch}.slide .t{padding:34px 30px 0}.slide p{margin-bottom:20px}.art{height:400px;flex:none;order:2;margin-top:auto}.a3 .phone:nth-child(n){top:44px}.a3 .phone:nth-child(2){top:20px}.kw{top:70px}.car{top:-10px}.hw1{top:30px}.hw2{top:130px}.browser{top:34px}.apps{grid-template-columns:1fr 1fr}.lab{grid-template-columns:1fr}.books3{grid-template-columns:1fr}.bookcard{display:grid;grid-template-columns:190px 1fr;grid-auto-rows:min-content;column-gap:28px;grid-template-rows:repeat(3,min-content) 1fr}.bc-stand{grid-row:1/5}.bc-cover,.bc-cover img{width:190px;height:auto;margin:0}}
-@media(max-width:640px){.wrap{padding:0 18px}section.wrap{padding-top:38px;padding-bottom:38px}header .wrap{height:58px}nav a{padding:9px 8px;font-size:14.5px}nav .ex{display:none}.logo{font-size:17px}
-.hero{padding-top:30px;padding-bottom:36px;min-height:0}.hero p{font-size:17px;margin:14px 0 22px}.facts{gap:0;justify-content:space-between;margin-top:26px}.facts b{font-size:26px}.facts span{font-size:14px}
-.stage{height:350px;width:100%;margin-top:4px}.stage .a{width:164px;left:50%;margin-left:-82px;top:8px}.stage .b{width:134px;left:4px;top:46px}.stage .c{width:134px;right:4px;top:46px}.stage .w1{width:112px;height:112px;right:14px;bottom:6px;border-width:6px}.stage .w2{width:98px;height:98px;left:14px;bottom:8px;border-width:6px}.phone{border-width:4px;border-radius:22px}
-.slide .t{padding:28px 22px 0}.slide h3{font-size:34px}.slide p{font-size:16.5px}.btn{padding:0 17px;font-size:15.5px}.slide .btn{padding:0 12px;font-size:15px}.art{height:330px}
-.a3 .phone:nth-child(1){width:140px;margin-left:-172px}.a3 .phone:nth-child(2){width:164px;margin-left:-82px}.a3 .phone:nth-child(3){width:140px;margin-left:32px}
-.fmt{width:100%}.posters{left:18px;gap:10px}.posters img{width:138px}.browser{left:22px;width:560px}.car{width:360px;margin-left:-130px;top:0}.kw{width:200px;height:200px;margin-left:-150px;top:96px}.hw1{width:222px;height:222px;margin-left:-160px;top:26px}.hw2{width:164px;height:164px;margin-left:4px;top:136px}
-.apps,.soon{grid-template-columns:1fr}.app{padding:18px}.win{min-height:320px}.win div{padding:24px}.soon a{gap:16px}.soon img{width:128px;height:112px}
-.bookcard{display:flex;padding:26px 22px}.bc-cover,.bc-cover img{width:168px;margin:0 auto}.bc-cover{margin-bottom:22px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;border-radius:14px;font-weight:700;font-size:17px;white-space:nowrap;background:#fff;color:#0b0c10;transition:transform .18s,background .18s}
+.btn:hover{transform:translateY(-2px)} .btn.gh{background:rgba(255,255,255,.14);color:#fff;backdrop-filter:blur(10px)} .btn.gh:hover{background:rgba(255,255,255,.24)}
+
+/* 윗줄 */
+header{position:fixed;inset:0 0 auto;z-index:30;transition:background .25s}
+header.on{background:rgba(7,8,12,.86);backdrop-filter:blur(16px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;min-height:48px;gap:11px;font-weight:800;font-size:21px;letter-spacing:-.03em}
+.logo img{width:40px;height:40px;border-radius:11px}
+nav{display:flex;gap:2px} nav a{display:flex;align-items:center;height:48px;padding:0 16px;font-size:17px;font-weight:600;border-radius:12px;white-space:nowrap;text-shadow:0 1px 10px rgba(0,0,0,.6)} nav a:hover{background:rgba(255,255,255,.12)}
+
+/* 첫 화면: 직접 만든 것들의 벽 */
+.hero{position:relative;height:100vh;height:100svh;min-height:640px;max-height:1080px;overflow:hidden;display:flex;align-items:center}
+.wall{position:absolute;top:50%;right:-90px;width:1190px;height:170%;transform:translateY(-50%) rotate(9deg);display:flex;gap:18px}
+.wall>div{flex:1;overflow:hidden}
+.wall .c{display:flex;flex-direction:column;gap:18px;animation:up 70s linear infinite;will-change:transform}
+.wall>div:nth-child(even) .c{animation-name:down;animation-duration:84s}
+.wall>div:nth-child(3) .c{animation-duration:62s}
+.wall img{width:100%;border-radius:16px;background:#12141b}
+@keyframes up{to{transform:translateY(calc(-50% - 9px))}} @keyframes down{from{transform:translateY(calc(-50% - 9px))}to{transform:none}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 26%,rgba(7,8,12,.84) 44%,rgba(7,8,12,.1) 64%,transparent),linear-gradient(0deg,var(--bg),transparent 22%),linear-gradient(180deg,rgba(7,8,12,.8),transparent 16%)}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{font-size:clamp(46px,5.9vw,92px);font-weight:800;line-height:1.1;letter-spacing:-.055em}
+.hero p{font-size:clamp(18px,1.5vw,22px);color:#d6dae3;margin:26px 0 34px;max-width:25em}
+.facts{display:flex;gap:44px;margin-top:52px} .facts b{display:block;font-size:40px;font-weight:800;letter-spacing:-.04em;line-height:1.1} .facts span{font-size:16px;color:var(--mu)}
+
+/* 대표작 무대 */
+#projects{position:relative;background:#000}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;position:relative;height:min(900px,100vh);min-height:680px;overflow:hidden;background:var(--b);display:flex;align-items:center;padding-bottom:104px}
+.scene{position:absolute;inset:0}
+.scene>*{position:absolute}
+.bgv{inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
+.scene>.phone,.scene>.watch,.scene>.browser,.scene>.cover,.scene>.car{z-index:2} .scene>.dt1,.scene>.kw,.scene>.hw2{z-index:3}
+.scene::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,var(--b) 14%,color-mix(in srgb,var(--b) 74%,transparent) 34%,transparent 58%),linear-gradient(0deg,rgba(0,0,0,.78),transparent 26%)}
+.slide .wrap{position:relative;z-index:3}
+.slide .t{max-width:460px}
+.slide .k{font-size:18px;font-weight:700;color:var(--c)}
+.slide h3{font-size:clamp(48px,5.6vw,84px);font-weight:800;letter-spacing:-.055em;line-height:1.08;margin:4px 0 20px}
+.slide p{font-size:19.5px;color:#e3e6ed;margin-bottom:30px}
+/* 방탈출: 기울인 방 다섯 칸 */
+.rooms{right:-60px;top:0;bottom:0;width:70%;display:flex;gap:10px}
+.rooms div{flex:1;overflow:hidden;transform:skewX(-7deg);transition:flex-grow .5s cubic-bezier(.2,.8,.2,1);position:relative;background:#111}
+.rooms div:hover{flex-grow:1.9}
+.rooms video{position:absolute;top:0;left:50%;height:100%;width:max(150%,440px);max-width:none;object-fit:cover;transform:translateX(-50%) skewX(7deg)}
+.phone{border-radius:38px;border:7px solid #20232c;background:#000;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.6),0 0 0 1px #454a58}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top}
+.watch{border-radius:50%;border:13px solid #252932;background:#000;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.65),0 0 0 1px #535968}
+.watch img{width:100%;height:100%;object-fit:cover}
+.knot{right:0;top:0;height:100%;width:76%;object-fit:cover;max-width:none;-webkit-mask:linear-gradient(90deg,transparent,#000 34%);mask:linear-gradient(90deg,transparent,#000 34%)}
+.flow{right:4%;top:0;height:100%;width:auto;max-width:none;aspect-ratio:800/864;object-fit:cover;-webkit-mask:linear-gradient(90deg,transparent,#000 26%,#000 74%,transparent);mask:linear-gradient(90deg,transparent,#000 26%,#000 74%,transparent)}
+.cover{width:218px;border-radius:14px;box-shadow:0 30px 60px rgba(0,0,0,.7)}
+.browser{right:5%;top:13%;width:min(53%,860px);border-radius:16px;overflow:hidden;box-shadow:0 50px 110px rgba(0,0,0,.65);background:#e7e9ef}
+.browser::before{content:"";display:block;height:34px;background:radial-gradient(circle at 20px 17px,#ff6058 5px,transparent 6px),radial-gradient(circle at 40px 17px,#ffbd2e 5px,transparent 6px),radial-gradient(circle at 60px 17px,#28c840 5px,transparent 6px)}
+.dt{aspect-ratio:480/1040}
+.dt1{width:300px;right:23%;top:9%} .dt2{width:262px;right:calc(23% - 250px);top:17%;transform:rotate(6deg)} .dt3{width:262px;right:calc(23% + 288px);top:17%;transform:rotate(-6deg)}
+.car{width:min(62%,960px);right:2%;top:1%;max-width:none;mix-blend-mode:lighten}
+.kw{width:310px;height:310px;right:41%;top:40%}
+.hw1{width:400px;height:400px;right:27%;top:13%}.hw2{width:290px;height:290px;right:8%;top:38%}
+.arrow{position:absolute;bottom:128px;z-index:6;width:60px;height:60px;border-radius:50%;background:rgba(10,12,18,.62);backdrop-filter:blur(10px);display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.arrow:hover{background:#fff;color:#0b0c10} .arrow svg{width:28px;height:28px} .prev{right:calc(max(0px,50vw - 680px) + 110px)}.next{right:calc(max(0px,50vw - 680px) + 40px)}
+.dock{position:absolute;left:0;right:0;bottom:22px;z-index:7}
+.dock .in{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;padding:8px;border-radius:22px;background:rgba(14,16,23,.72);backdrop-filter:blur(22px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+.dock button{display:flex;align-items:center;gap:12px;text-align:left;min-height:66px;padding:8px 12px;border-radius:16px;position:relative;overflow:hidden;min-width:0;transition:background .2s}
+.dock button:hover{background:rgba(255,255,255,.08)}
+.dock img{width:46px;height:46px;border-radius:12px;flex:none}
+.dock b{display:block;font-size:16px;line-height:1.3;letter-spacing:-.02em;white-space:nowrap} .dock small{display:block;font-size:14px;color:var(--mu);line-height:1.35;white-space:nowrap}
+.dock .on{background:rgba(255,255,255,.14)} .dock .on::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--c)}
+
+/* 앱·연구 그림판 */
+.sec{padding-top:120px;padding-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin-top:38px}
+.tile{position:relative;border-radius:26px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;min-height:420px;padding:28px;isolation:isolate;background:var(--g,#14161d)}
+.tile>img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.tile:hover>img.ph{transform:scale(1.05)}
+.tile.p::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(4,5,9,.94) 4%,rgba(4,5,9,.66) 32%,transparent 66%)}
+.tile .ic{position:absolute;left:28px;top:28px;width:104px;height:104px;border-radius:25px;box-shadow:0 18px 40px rgba(0,0,0,.4);transition:transform .3s} .tile:hover .ic{transform:translateY(-5px) rotate(-3deg)}
+.tile h3{font-size:29px;font-weight:800;letter-spacing:-.04em;line-height:1.25} .tile p{font-size:17px;color:#dde1e9;margin-top:6px}
+.tile em{font-style:normal;font-weight:700;font-size:16px;margin-top:14px;color:#fff;display:inline-flex;align-items:center;gap:7px} .tile em::after{content:"→";transition:transform .2s} .tile:hover em::after{transform:translateX(5px)}
+.tile .aw{align-self:flex-start;font-size:16px;font-weight:800;color:#201500;background:#ffc85a;border-radius:9px;padding:5px 12px;margin-bottom:12px}
+.s7{grid-column:span 7}.s5{grid-column:span 5}.s3.p::after{background:linear-gradient(0deg,#05060a 24%,rgba(4,5,9,.8) 42%,transparent 72%)}
+.s3{grid-column:span 3;min-height:352px;padding:26px}.s3 h3{font-size:24px}.s3 p{font-size:16px}
+.s7,.s5{min-height:460px} .s7 h3,.s5 h3{font-size:38px}
+
+/* 책: 밝은 바탕 */
+#book{background:#f0eae0;color:#17140f;margin-top:130px;padding:110px 0 120px;color-scheme:light}
+.books{display:grid;grid-template-columns:repeat(3,1fr);gap:56px;margin-top:20px}
+.bk{display:grid;grid-template-rows:auto auto 1fr}
+.bk .cv{display:flex;align-items:flex-end;justify-content:center;height:480px;padding-bottom:0;border-bottom:10px solid #d3c7b3;box-shadow:0 14px 18px -12px rgba(80,60,30,.35)}
+.bk .cv img{height:420px;width:auto;border-radius:3px 7px 7px 3px;box-shadow:-1px 0 0 #fff4,18px 10px 34px rgba(60,42,16,.42),4px 0 8px rgba(60,42,16,.3);transition:transform .35s;transform-origin:50% 100%}
+.bk .cv:hover img{transform:translateY(-10px) scale(1.02)}
+.bk .hd{padding:30px 0 20px} .bk .v{font-size:16px;font-weight:700;color:#97591a} .bk h3{font-size:27px;font-weight:800;letter-spacing:-.04em;line-height:1.3;margin-top:4px} .bk .hd p{font-size:17px;color:#5c5344;margin-top:8px}
+.buy{display:grid;grid-template-columns:62px 1fr;gap:10px 8px;align-content:start} .buy>span{font-size:16px;font-weight:600;color:#6d6352;line-height:44px}
+.buy div{display:flex;flex-wrap:wrap;gap:7px} .buy a{display:inline-flex;align-items:center;height:44px;padding:0 12px;border-radius:11px;background:#fff;font-weight:700;font-size:16px;box-shadow:inset 0 0 0 1px #ddd2bf;white-space:nowrap} .buy a:hover{background:#17140f;color:#fff}
+.buy small{grid-column:1/-1;font-size:15px;color:#6d6352;margin-top:4px}
+
+footer{padding:64px 0 74px;color:var(--mu);font-size:15px}
+footer .top{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px} footer .top a{display:inline-flex;align-items:center;min-height:52px;padding:0 20px;border-radius:14px;background:#171a22;color:#fff;font-weight:700;font-size:17px} footer .top a:hover{background:#262b37}
+.biz b{color:#dfe3ea;font-weight:600} .biz div{padding:2px 0}
+
+@media(max-width:1240px){.dock .in{display:flex;overflow-x:auto;scrollbar-width:none}.dock .in::-webkit-scrollbar{display:none}.dock button{flex:0 0 auto;padding-right:18px}.s3{grid-column:span 6;min-height:320px}.books{gap:32px}.bk .cv{height:400px}.bk .cv img{height:345px}
+.dt1{right:22%;width:270px}.dt2{right:calc(22% - 170px);width:230px}.dt3{display:none}.hw1{width:320px;height:320px;right:22%}.hw2{width:230px;height:230px;right:4%;top:46%}.kw{width:230px;height:230px;right:27%;top:47%}.rooms div:nth-child(5){display:none}.cover:last-of-type{display:none}}
+@media(max-width:860px){
+.wrap{padding:0 20px} header .wrap{height:62px} .logo{font-size:19px} .logo img{width:36px;height:36px} nav a{padding:0 11px;font-size:16px} nav .ex{display:none}
+.hero{align-items:flex-end;padding-bottom:34px;max-height:none;min-height:660px}
+.wall{width:max(620px,122vw);right:-120px;top:-60px;height:86%;transform:rotate(9deg);gap:11px} .wall .c{gap:11px} .wall img{border-radius:12px} .wall>div:nth-child(5){display:none}
+.hero::after{background:linear-gradient(0deg,var(--bg) 33%,rgba(7,8,12,.82) 50%,transparent 74%),linear-gradient(180deg,rgba(7,8,12,.78),transparent 14%)}
+.hero h1{font-size:clamp(40px,11.8vw,60px)} .hero p{margin:14px 0 20px;font-size:17.5px} .facts{gap:28px;margin-top:26px} .facts b{font-size:29px} .facts span{font-size:15px}
+.slide{height:auto;min-height:0;display:block;padding:0 0 118px} .scene{position:relative;inset:auto;height:390px;overflow:hidden} .scene>.phone{z-index:0}.scene>.dt1{z-index:1}
+.scene::after{background:linear-gradient(0deg,var(--b),transparent 34%)} .scene>.watch{z-index:3}
+.slide .t{max-width:none;margin-top:-22px} .slide h3{font-size:46px;margin:2px 0 10px} .slide p{font-size:17.5px;margin-bottom:20px} .slide .k{font-size:17px} .slide .btn{min-height:50px;padding:0 17px;font-size:16px} .slide .row{gap:8px}
+.rooms{width:auto;left:-30px;right:-30px;gap:6px} .rooms div:nth-child(n+4){display:none}
+.knot{width:100%;height:330px;top:56px;-webkit-mask:linear-gradient(transparent,#000 12%);mask:linear-gradient(transparent,#000 12%)} .flow{right:50%;transform:translateX(50%);width:100%;height:auto;top:0;-webkit-mask:none;mask:none} .cover{display:none}
+.browser{left:20px;right:20px;width:auto;top:92px} .dt1{width:196px;right:calc(50% - 98px);top:76px}.dt2{width:170px;right:-24px;top:112px}.dt3{display:block;width:170px;right:auto;left:-24px;top:112px}
+.car{width:430px;right:calc(50% - 215px);top:52px}.kw{width:176px;height:176px;border-width:9px;right:20px;top:192px}
+.hw1{width:236px;height:236px;border-width:10px;right:auto;left:24px;top:84px}.hw2{width:164px;height:164px;border-width:8px;right:18px;top:204px}
+.arrow{display:none} .dock{bottom:16px} .dock .wrap{padding:0 12px} .dock .in{gap:4px;padding:6px;border-radius:20px} .dock button{min-height:60px;padding:6px 14px 6px 8px} .dock img{width:44px;height:44px}
+.tile .aw{font-size:14.5px;padding:5px 10px} .sec{padding-top:84px} .grid{gap:12px;margin-top:24px} .s7,.s5{grid-column:1/-1;min-height:380px} .s7 h3,.s5 h3{font-size:31px} .tile{padding:22px;border-radius:22px}
+.s3{grid-column:1/-1;min-height:0} .s3:not(.p){padding-left:124px;min-height:132px;justify-content:center} .s3 .ic{left:22px;top:50%;margin-top:-41px;width:82px;height:82px;border-radius:20px} .s3 em{margin-top:8px} .s3.p{min-height:280px}
+#book{margin-top:90px;padding:74px 0 80px} .books{grid-template-columns:1fr;gap:52px;margin-top:28px} .bk{grid-template-columns:138px 1fr;grid-template-rows:auto auto;column-gap:18px} .bk .cv{height:auto;border:0;box-shadow:none;align-items:flex-start} .bk .cv img{width:138px;height:auto} .bk .hd{padding:0 0 18px} .bk h3{font-size:22px} .bk .hd p{font-size:16px} .buy{grid-column:1/-1;margin-top:18px}
+}
+@media(min-width:561px) and (max-width:860px){.scene{height:460px}.browser{left:70px;right:70px}.s3{grid-column:span 6}.s3:not(.p){min-height:170px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wall .c{animation:none}*{transition:none!important}}
   </style>
 </head>
 <body>
-  <header><div class="wrap">
-    <a class="logo" href="/"><img src="/logos/allthatai.png" alt="" width="34" height="34"/>AllThatAI</a>
+  <header id="hd"><div class="wrap">
+    <a class="logo" href="/"><img src="/logos/allthatai.png" alt="" width="40" height="40"/>AllThatAI</a>
     <nav><a href="#projects">대표작</a><a href="#apps" class="ex">앱·서비스</a><a href="#lab" class="ex">연구</a><a href="#book">책</a><a href="#contact">연락처</a></nav>
   </div></header>
   <main>
-    <div class="wrap hero">
-      <div>
+    <div class="hero">
+      <div class="wall" aria-hidden="true"><div><div class="c"><img src="/media/wall/haenyeo-breath.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/gangho.webp" alt="" width="320" height="300" decoding="async"/><img src="/media/wall/clockwork-automaton.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/b3.webp" alt="" width="320" height="451" decoding="async"/><img src="/media/wall/last-train.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/haenyeo-breath.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/gangho.webp" alt="" width="320" height="300" decoding="async"/><img src="/media/wall/clockwork-automaton.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/b3.webp" alt="" width="320" height="451" decoding="async"/><img src="/media/wall/last-train.webp" alt="" width="320" height="480" decoding="async"/></div></div><div><div class="c"><img src="/media/wall/claw-machine.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/tie.webp" alt="" width="320" height="300" decoding="async"/><img src="/media/wall/ditto.webp" alt="" width="320" height="520" decoding="async"/><img src="/media/wall/snowman-factory.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/family.webp" alt="" width="320" height="430" decoding="async"/><img src="/media/wall/claw-machine.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/tie.webp" alt="" width="320" height="300" decoding="async"/><img src="/media/wall/ditto.webp" alt="" width="320" height="520" decoding="async"/><img src="/media/wall/snowman-factory.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/family.webp" alt="" width="320" height="430" decoding="async"/></div></div><div><div class="c"><img src="/media/wall/closed-park.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/toon-1.webp" alt="" width="320" height="427" decoding="async"/><img src="/media/wall/hit.webp" alt="" width="320" height="340" decoding="async"/><img src="/media/wall/ice-fishing-tent.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/b2.webp" alt="" width="320" height="451" decoding="async"/><img src="/media/wall/closed-park.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/toon-1.webp" alt="" width="320" height="427" decoding="async"/><img src="/media/wall/hit.webp" alt="" width="320" height="340" decoding="async"/><img src="/media/wall/ice-fishing-tent.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/b2.webp" alt="" width="320" height="451" decoding="async"/></div></div><div><div class="c"><img src="/media/wall/haenyeo-breath.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/key.webp" alt="" width="320" height="340" decoding="async"/><img src="/media/wall/maze-dungeon.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/toon-4.webp" alt="" width="320" height="427" decoding="async"/><img src="/media/wall/bestho.webp" alt="" width="320" height="240" decoding="async"/><img src="/media/wall/haenyeo-breath.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/key.webp" alt="" width="320" height="340" decoding="async"/><img src="/media/wall/maze-dungeon.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/toon-4.webp" alt="" width="320" height="427" decoding="async"/><img src="/media/wall/bestho.webp" alt="" width="320" height="240" decoding="async"/></div></div><div><div class="c"><img src="/media/wall/whale-camp.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/b1.webp" alt="" width="320" height="465" decoding="async"/><img src="/media/wall/toon-2.webp" alt="" width="320" height="427" decoding="async"/><img src="/media/wall/npc-strike.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/karaoke-100.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/toon-3.webp" alt="" width="320" height="427" decoding="async"/><img src="/media/wall/whale-camp.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/b1.webp" alt="" width="320" height="465" decoding="async"/><img src="/media/wall/toon-2.webp" alt="" width="320" height="427" decoding="async"/><img src="/media/wall/npc-strike.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/karaoke-100.webp" alt="" width="320" height="480" decoding="async"/><img src="/media/wall/toon-3.webp" alt="" width="320" height="427" decoding="async"/></div></div></div>
+      <div class="wrap">
         <h1>방탈출 게임부터<br>테슬라 워치 키까지</h1>
         <p>올댓에이아이는 AI로 앱과 서비스를 만듭니다. 기획부터 출시, 운영까지 직접 합니다.</p>
         <div class="row"><a class="btn" href="#projects">대표작 보기</a><a class="btn gh" href="#book">책 보기</a></div>
         <div class="facts"><div><b>9개</b><span>Google Play 앱</span></div><div><b>124편</b><span>방탈출 시리즈</span></div><div><b>3권</b><span>출간한 책</span></div></div>
       </div>
-      <div class="stage">
-        <div class="phone b"><img src="/media/tie-camera.webp" alt="AllThatTie 매듭 코치 화면"/></div>
-        <div class="phone a"><video muted loop playsinline preload="none" poster="/media/exit-bunker-fallout.webp" data-src="/media/exit-bunker-fallout.mp4" aria-label="AllThatExit 방탈출 게임 화면"></video></div>
-        <div class="phone c"><img src="/media/ditto-home.webp" alt="Ditto 내 방 화면"/></div>
-        <div class="watch w2"><img src="/media/hit-watch.webp" alt="AllThatHit 계수기 워치 화면"/></div>
-        <div class="watch w1"><img src="/media/key-watch.webp" alt="AllThatKey 테슬라 워치 키 화면"/></div>
-      </div>
     </div>
 
     <!-- 대표작 순서는 사장님 지정: 익사이트 → 타이 → 툰 → 링크 → 디토 → 키 → 힛 -->
-    <section id="projects" class="wrap" aria-roledescription="carousel" aria-label="대표작">
-      <h2>대표작</h2>
-      <div class="show-frame">
-        <div class="show-track" id="showTrack">
-        <article class="slide" style="--c:#f0c674;--g:linear-gradient(115deg,#1c160c,#33240f)" aria-label="AllThatExit">
-          <div class="t"><span class="k">3D 방탈출</span><h3>AllThatExit</h3><p>방을 둘러보고, 서랍을 열고, 금고를 돌려 빠져나갑니다. 시리즈 124편을 혼자서도, 2~6명이 함께도 할 수 있습니다.</p><div class="row"><a class="btn" href="https://exit.allthatai.kr" target="_blank" rel="noopener">게임 보기</a><a class="btn gh" href="https://play.google.com/store/apps/details?id=kr.allthatai.exit3d" target="_blank" rel="noopener">Google Play</a><a class="btn gh" href="https://apps.apple.com/app/id6828492037" target="_blank" rel="noopener">App Store</a></div></div>
-          <div class="art a3"><div class="phone"><video muted loop playsinline preload="none" poster="/media/exit-avalanche-15-minutes.webp" data-src="/media/exit-avalanche-15-minutes.mp4" aria-label="눈 덮인 산의 방"></video></div><div class="phone"><video muted loop playsinline preload="none" poster="/media/exit-bunker-fallout.webp" data-src="/media/exit-bunker-fallout.mp4" aria-label="벙커 방"></video></div><div class="phone"><video muted loop playsinline preload="none" poster="/media/exit-animal-fable.webp" data-src="/media/exit-animal-fable.mp4" aria-label="숲속 방"></video></div></div>
+    <section id="projects" aria-roledescription="carousel" aria-label="대표작">
+      <div class="track" id="showTrack">
+        <article class="slide" style="--c:#ffcf70;--b:#0c0906" aria-label="AllThatExit">
+          <div class="scene"><div class="rooms"><div><video muted loop playsinline preload="none" poster="/media/exit-haenyeo-breath.webp" data-src="/media/exit-haenyeo-breath.mp4" aria-label="바닷속 방"></video></div><div><video muted loop playsinline preload="none" poster="/media/exit-clockwork-automaton.webp" data-src="/media/exit-clockwork-automaton.mp4" aria-label="시계 장치 방"></video></div><div><video muted loop playsinline preload="none" poster="/media/exit-claw-machine.webp" data-src="/media/exit-claw-machine.mp4" aria-label="인형 뽑기 기계 안"></video></div><div><video muted loop playsinline preload="none" poster="/media/exit-ice-fishing-tent.webp" data-src="/media/exit-ice-fishing-tent.mp4" aria-label="얼음낚시 텐트"></video></div><div><video muted loop playsinline preload="none" poster="/media/exit-closed-park.webp" data-src="/media/exit-closed-park.mp4" aria-label="문 닫은 놀이공원"></video></div></div></div>
+          <div class="wrap"><div class="t"><span class="k">3D 방탈출</span><h3>AllThatExit</h3><p>방을 둘러보고, 서랍을 열고, 금고를 돌려 빠져나갑니다. 시리즈 124편을 혼자서도, 2~6명이 함께도 할 수 있습니다.</p><div class="row"><a class="btn" href="https://exit.allthatai.kr" target="_blank" rel="noopener">게임 보기</a><a class="btn gh" href="https://play.google.com/store/apps/details?id=kr.allthatai.exit3d" target="_blank" rel="noopener">Google Play</a><a class="btn gh" href="https://apps.apple.com/app/id6828492037" target="_blank" rel="noopener">App Store</a></div></div></div>
         </article>
-        <article class="slide" style="--c:#ff9d4d;--g:linear-gradient(115deg,#1d120b,#3a1d0c)" aria-label="AllThatTie">
-          <div class="t"><span class="k">매듭 코치</span><h3>AllThatTie</h3><p>3D 안내를 보며 한 단계씩 묶습니다. 카메라는 줄이 잘 보이는지 알려 줍니다. 신발끈부터 등반 매듭까지 25가지입니다.</p><div class="row"><a class="btn" href="/allthattie/">앱 보기</a><a class="btn gh" href="https://play.google.com/store/apps/details?id=kr.allthatai.allthattie" target="_blank" rel="noopener">Google Play</a></div></div>
-          <div class="art a3"><div class="phone"><img src="/media/tie-guide3d.webp" alt="3D 매듭 안내 화면" loading="lazy" decoding="async"/></div><div class="phone"><img src="/media/tie-camera.webp" alt="카메라로 매듭을 보는 화면" loading="lazy" decoding="async"/></div><div class="phone"><img src="/media/tie-list.webp" alt="매듭 목록 화면" loading="lazy" decoding="async"/></div></div>
+        <article class="slide" style="--c:#ff9d4d;--b:#1c252c" aria-label="AllThatTie">
+          <div class="scene"><video class="knot" muted loop playsinline preload="none" poster="/media/tie-knot.webp" data-src="/media/tie-knot.mp4" aria-label="3D 줄로 8자 매듭을 묶는 화면"></video></div>
+          <div class="wrap"><div class="t"><span class="k">매듭 코치</span><h3>AllThatTie</h3><p>3D 안내를 보며 한 단계씩 묶습니다. 카메라는 줄이 잘 보이는지 알려 줍니다. 신발끈부터 등반 매듭까지 25가지입니다.</p><div class="row"><a class="btn" href="/allthattie/">앱 보기</a><a class="btn gh" href="https://play.google.com/store/apps/details?id=kr.allthatai.allthattie" target="_blank" rel="noopener">Google Play</a></div></div></div>
         </article>
-        <article class="slide" style="--c:#8f9dff;--g:linear-gradient(115deg,#10122a,#251a48)" aria-label="AllThatToon">
-          <div class="t"><span class="k">AI 웹툰</span><h3>AllThatToon</h3><p>이야기를 쓰면 AI가 컷을 그립니다. 완성한 웹툰과 웹소설은 바로 연재하고 읽을 수 있습니다. 지금은 베타라 무료입니다.</p><div class="row"><a class="btn" href="https://toon.allthatai.kr" target="_blank" rel="noopener">시작하기</a><a class="btn gh" href="https://toon.allthatai.kr/#platform" target="_blank" rel="noopener">작품 구경</a></div></div>
-          <div class="art "><div class="posters"><img src="/media/toon-1.webp" alt="심해, 1800미터" loading="lazy" decoding="async"/><img src="/media/toon-2.webp" alt="폐하, 식사부터 하시죠" loading="lazy" decoding="async"/><img src="/media/toon-4.webp" alt="회광: 두 번째 칼날" loading="lazy" decoding="async"/><img src="/media/toon-3.webp" alt="오월, 부치지 못한 편지" loading="lazy" decoding="async"/></div></div>
+        <article class="slide" style="--c:#a9b0ff;--b:#06060d" aria-label="AllThatToon">
+          <div class="scene"><video class="flow" muted loop playsinline preload="none" poster="/media/toon-flow.webp" data-src="/media/toon-flow.mp4" aria-label="웹툰 컷이 흘러내리는 화면"></video><img class="cover" style="right:3.5%;top:12%;transform:rotate(5deg)" src="/media/toon-2.webp" alt="폐하, 식사부터 하시죠" loading="lazy" decoding="async"/><img class="cover" style="right:43%;top:36%;transform:rotate(-6deg)" src="/media/toon-1.webp" alt="심해, 1800미터" loading="lazy" decoding="async"/></div>
+          <div class="wrap"><div class="t"><span class="k">AI 웹툰</span><h3>AllThatToon</h3><p>이야기를 쓰면 AI가 컷을 그립니다. 완성한 웹툰과 웹소설은 바로 연재하고 읽을 수 있습니다. 지금은 베타라 무료입니다.</p><div class="row"><a class="btn" href="https://toon.allthatai.kr" target="_blank" rel="noopener">시작하기</a><a class="btn gh" href="https://toon.allthatai.kr/#platform" target="_blank" rel="noopener">작품 구경</a></div></div></div>
         </article>
-        <article class="slide" style="--c:#6fb1ff;--g:linear-gradient(115deg,#0c1730,#1b2a63)" aria-label="AllThatLink">
-          <div class="t"><span class="k">GPU 나눠 쓰기</span><h3>AllThatLink</h3><p>남는 그래픽카드를 빌려주고, 필요한 사람은 빌려 씁니다. 장비가 없어도 AI 모델을 학습하고 돌릴 수 있습니다. 베타 운영 중입니다.</p><div class="row"><a class="btn" href="https://link.allthatai.kr" target="_blank" rel="noopener">시작하기</a></div></div>
-          <div class="art "><div class="browser"><img src="/media/link.webp" alt="AllThatLink 첫 화면" loading="lazy" decoding="async"/></div></div>
+        <article class="slide" style="--c:#7cc0ff;--b:#050b1c" aria-label="AllThatLink">
+          <div class="scene"><video class="bgv" muted loop playsinline preload="none" poster="/media/link-light.webp" data-src="/media/link-light.mp4" aria-hidden="true"></video><div class="browser"><img src="/media/link.webp" alt="AllThatLink 첫 화면" loading="lazy" decoding="async"/></div></div>
+          <div class="wrap"><div class="t"><span class="k">GPU 나눠 쓰기</span><h3>AllThatLink</h3><p>남는 그래픽카드를 빌려주고, 필요한 사람은 빌려 씁니다. 장비가 없어도 AI 모델을 학습하고 돌릴 수 있습니다. 베타 운영 중입니다.</p><div class="row"><a class="btn" href="https://link.allthatai.kr" target="_blank" rel="noopener">시작하기</a></div></div></div>
         </article>
-        <article class="slide" style="--c:#ff7dbd;--g:linear-gradient(115deg,#1f0d25,#481640)" aria-label="Ditto">
-          <div class="t"><span class="k">동네 인연</span><h3>Ditto</h3><p>동네 사람과 익명으로 이어집니다. 사진보다 내 방, 취향, 말투로 먼저 알아 가는 앱입니다.</p><div class="row"><a class="btn" href="https://ditto.allthatai.kr" target="_blank" rel="noopener">시작하기</a><a class="btn gh" href="https://play.google.com/store/apps/details?id=app.ditto.client" target="_blank" rel="noopener">Google Play</a><a class="btn gh" href="https://apps.apple.com/kr/app/id6784051704" target="_blank" rel="noopener">App Store</a></div></div>
-          <div class="art a3"><div class="phone"><img src="/media/ditto-lounge.webp" alt="모임 라운지 화면" loading="lazy" decoding="async"/></div><div class="phone"><img src="/media/ditto-home.webp" alt="내 방 화면" loading="lazy" decoding="async"/></div><div class="phone"><img src="/media/ditto-snap.webp" alt="동네 사람 화면" loading="lazy" decoding="async"/></div></div>
+        <article class="slide" style="--c:#ff8fc8;--b:#1c0820" aria-label="Ditto">
+          <div class="scene" style="background:radial-gradient(60% 80% at 72% 42%,#b52b8c,#4d1660 55%,#1c0820)"><div class="phone dt dt3"><img src="/media/ditto-lounge.webp" alt="모임 라운지 화면" loading="lazy" decoding="async"/></div><div class="phone dt dt2"><img src="/media/ditto-snap.webp" alt="동네 사람 화면" loading="lazy" decoding="async"/></div><div class="phone dt dt1"><img src="/media/ditto-home.webp" alt="내 방 화면" loading="lazy" decoding="async"/></div></div>
+          <div class="wrap"><div class="t"><span class="k">동네 인연</span><h3>Ditto</h3><p>동네 사람과 익명으로 이어집니다. 사진보다 내 방, 취향, 말투로 먼저 알아 가는 앱입니다.</p><div class="row"><a class="btn" href="https://ditto.allthatai.kr" target="_blank" rel="noopener">시작하기</a><a class="btn gh" href="https://play.google.com/store/apps/details?id=app.ditto.client" target="_blank" rel="noopener">Google Play</a><a class="btn gh" href="https://apps.apple.com/kr/app/id6784051704" target="_blank" rel="noopener">App Store</a></div></div></div>
         </article>
-        <article class="slide" style="--c:#6db8ff;--g:linear-gradient(115deg,#0b1017,#15263b)" aria-label="AllThatKey">
-          <div class="t"><span class="k">테슬라 워치 키</span><h3>AllThatKey</h3><p>갤럭시 워치로 테슬라를 엽니다. 차 옆에서는 폰 없이 열고, “트렁크 열어”라고 말해도 됩니다.</p><div class="row"><a class="btn" href="/allthatkey/">앱 보기</a><a class="btn gh" href="https://play.google.com/store/apps/details?id=kr.allthatai.keyprobe" target="_blank" rel="noopener">Google Play</a></div></div>
-          <div class="art "><img src="/media/key-car.webp" alt="" loading="lazy" decoding="async" class="car"/><div class="watch kw"><img src="/media/key-watch.webp" alt="워치에 뜬 배터리와 차량 상태" loading="lazy" decoding="async"/></div></div>
+        <article class="slide" style="--c:#8accff;--b:#070b12" aria-label="AllThatKey">
+          <div class="scene" style="background:radial-gradient(55% 60% at 70% 46%,#1d4a80,#0b1a2e 58%,#070b12)"><img src="/media/key-car.webp" alt="" loading="lazy" decoding="async" class="car"/><div class="watch kw"><img src="/media/key-watch.webp" alt="워치에 뜬 배터리와 차량 상태" loading="lazy" decoding="async"/></div></div>
+          <div class="wrap"><div class="t"><span class="k">테슬라 워치 키</span><h3>AllThatKey</h3><p>갤럭시 워치로 테슬라를 엽니다. 차 옆에서는 폰 없이 열고, “트렁크 열어”라고 말해도 됩니다.</p><div class="row"><a class="btn" href="/allthatkey/">앱 보기</a><a class="btn gh" href="https://play.google.com/store/apps/details?id=kr.allthatai.keyprobe" target="_blank" rel="noopener">Google Play</a></div></div></div>
         </article>
-        <article class="slide" style="--c:#ffb454;--g:linear-gradient(115deg,#0b1622,#12344a)" aria-label="AllThatHit">
-          <div class="t"><span class="k">쭈꾸미 계수기</span><h3>AllThatHit</h3><p>낚시하면서 손목에서 바로 셉니다. 화면을 누르거나 말하면 한 마리씩 올라가고, 물때를 물어보면 답합니다.</p><div class="row"><a class="btn" href="/allthathit/">앱 보기</a><a class="btn gh" href="https://play.google.com/store/apps/details?id=kr.allthatai.allthathit" target="_blank" rel="noopener">Google Play</a></div></div>
-          <div class="art "><div class="watch hw1"><img src="/media/hit-watch.webp" alt="쭈꾸미 36마리를 센 워치 화면" loading="lazy" decoding="async"/></div><div class="watch hw2"><img src="/media/hit-watch2.webp" alt="물때를 답하는 워치 화면" loading="lazy" decoding="async"/></div></div>
+        <article class="slide" style="--c:#ffc06a;--b:#101a22" aria-label="AllThatHit">
+          <div class="scene"><img class="bgv" src="/media/sea.webp" alt="" loading="lazy" decoding="async"/><div class="watch hw1"><img src="/media/hit-watch.webp" alt="쭈꾸미 36마리를 센 워치 화면" loading="lazy" decoding="async"/></div><div class="watch hw2"><img src="/media/hit-watch2.webp" alt="물때를 답하는 워치 화면" loading="lazy" decoding="async"/></div></div>
+          <div class="wrap"><div class="t"><span class="k">쭈꾸미 계수기</span><h3>AllThatHit</h3><p>낚시하면서 손목에서 바로 셉니다. 화면을 누르거나 말하면 한 마리씩 올라가고, 물때를 물어보면 답합니다.</p><div class="row"><a class="btn" href="/allthathit/">앱 보기</a><a class="btn gh" href="https://play.google.com/store/apps/details?id=kr.allthatai.allthathit" target="_blank" rel="noopener">Google Play</a></div></div></div>
         </article>
-        </div>
-        <button class="arrow prev" type="button" aria-label="이전 대표작"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
-        <button class="arrow next" type="button" aria-label="다음 대표작"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
       </div>
-      <div class="chips" id="chips"><button type="button" style="--c:#f0c674"><b>AllThatExit</b><small>3D 방탈출</small></button><button type="button" style="--c:#ff9d4d"><b>AllThatTie</b><small>매듭 코치</small></button><button type="button" style="--c:#8f9dff"><b>AllThatToon</b><small>AI 웹툰</small></button><button type="button" style="--c:#6fb1ff"><b>AllThatLink</b><small>GPU 나눠 쓰기</small></button><button type="button" style="--c:#ff7dbd"><b>Ditto</b><small>동네 인연</small></button><button type="button" style="--c:#6db8ff"><b>AllThatKey</b><small>테슬라 워치 키</small></button><button type="button" style="--c:#ffb454"><b>AllThatHit</b><small>쭈꾸미 계수기</small></button></div>
+      <button class="arrow prev" type="button" aria-label="이전 대표작"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="arrow next" type="button" aria-label="다음 대표작"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div class="dock"><div class="wrap"><div class="in" id="chips"><button type="button" style="--c:#ffcf70"><img src="/media/icon-exit.webp" alt="" loading="lazy"/><span><b>AllThatExit</b><small>3D 방탈출</small></span></button><button type="button" style="--c:#ff9d4d"><img src="/media/icon-tie.webp" alt="" loading="lazy"/><span><b>AllThatTie</b><small>매듭 코치</small></span></button><button type="button" style="--c:#a9b0ff"><img src="/media/icon-toon.webp" alt="" loading="lazy"/><span><b>AllThatToon</b><small>AI 웹툰</small></span></button><button type="button" style="--c:#7cc0ff"><img src="/media/icon-link.webp" alt="" loading="lazy"/><span><b>AllThatLink</b><small>GPU 나눠 쓰기</small></span></button><button type="button" style="--c:#ff8fc8"><img src="/media/icon-ditto.webp" alt="" loading="lazy"/><span><b>Ditto</b><small>동네 인연</small></span></button><button type="button" style="--c:#8accff"><img src="/media/icon-key.webp" alt="" loading="lazy"/><span><b>AllThatKey</b><small>테슬라 워치 키</small></span></button><button type="button" style="--c:#ffc06a"><img src="/media/icon-hit.webp" alt="" loading="lazy"/><span><b>AllThatHit</b><small>쭈꾸미 계수기</small></span></button></div></div></div>
     </section>
 
-    <section id="apps" class="wrap">
+    <section id="apps" class="wrap sec">
       <h2>지금 쓸 수 있는 앱과 서비스</h2>
-      <div class="apps">
-        <a class="app" href="https://real.allthatai.kr/" target="_blank" rel="noopener"><img src="/media/icon-real.webp" alt="" loading="lazy" decoding="async"/><div><b>AllThatAI Real</b><span>중고거래·전세 사기 검증과 세금·계약 계산기. 무료 도구 100개</span><em>웹에서 열기</em></div></a>
-        <a class="app" href="https://bestho.allthatai.kr/" target="_blank" rel="noopener"><img src="/media/icon-bestho.webp" alt="" loading="lazy" decoding="async"/><div><b>베스트호</b><span>시흥 거북섬 선상체험낚시 예약 사이트. 실제 손님 예약을 받습니다</span><em>웹에서 열기</em></div></a>
-        <a class="app" href="https://play.google.com/store/apps/details?id=kr.allthatai.exit3d.family" target="_blank" rel="noopener"><img src="/media/icon-family.webp" alt="" loading="lazy" decoding="async"/><div><b>AllThatExit Family</b><span>아이와 함께 푸는 가족용 방탈출</span><em>Google Play</em></div></a>
-        <a class="app" href="https://play.google.com/store/apps/details?id=com.allthatai.allthatfinder" target="_blank" rel="noopener"><img src="/media/icon-finder.webp" alt="" loading="lazy" decoding="async"/><div><b>AllThatFinder</b><span>사진·영상·문서를 내용으로 찾습니다. 전부 폰 안에서 처리합니다</span><em>Google Play</em></div></a>
-        <a class="app" href="https://play.google.com/store/apps/details?id=kr.allthatai.allthatdetector" target="_blank" rel="noopener"><img src="/media/icon-detector.webp" alt="" loading="lazy" decoding="async"/><div><b>AllThatDetector</b><span>스마트 안경·녹음기·이어폰이 내는 전파를 찾아 알려 줍니다</span><em>Google Play</em></div></a>
-        <a class="app" href="https://lolbutler.allthatai.kr" target="_blank" rel="noopener"><img src="/media/icon-lol.webp" alt="" loading="lazy" decoding="async"/><div><b>LoL Butler</b><span>상대 팀 스펠과 궁극기 쿨타임을 대신 셉니다</span><em>웹에서 열기</em></div></a>
+      <div class="grid">
+        <a class="tile p s7" href="https://bestho.allthatai.kr/" target="_blank" rel="noopener"><img class="ph" src="/media/bestho-marina.webp" alt="거북섬 마리나에 있는 배" loading="lazy" decoding="async"/><h3>베스트호</h3><p>시흥 거북섬 선상체험낚시 예약 사이트. 실제 손님 예약을 받습니다</p><em>웹에서 열기</em></a>
+        <a class="tile p s5" href="https://play.google.com/store/apps/details?id=kr.allthatai.exit3d.family" target="_blank" rel="noopener"><img class="ph" src="/media/family-owl.webp" alt="부엉이와 다람쥐가 있는 숲속 방" loading="lazy" decoding="async"/><h3>AllThatExit Family</h3><p>아이와 함께 푸는 가족용 방탈출</p><em>Google Play</em></a>
+        <a class="tile s3" style="--g:linear-gradient(160deg,#5a2fb8,#1b2350 70%)" href="https://real.allthatai.kr/" target="_blank" rel="noopener"><img class="ic" src="/logos/allthatreal.png" alt="" loading="lazy" decoding="async"/><h3>AllThatAI Real</h3><p>중고거래·전세 사기 검증과 세금·계약 계산기. 무료 도구 100개</p><em>웹에서 열기</em></a>
+        <a class="tile s3" style="--g:linear-gradient(160deg,#0a7ea6,#0a2b48 70%)" href="https://play.google.com/store/apps/details?id=com.allthatai.allthatfinder" target="_blank" rel="noopener"><img class="ic" src="/media/icon-finder.webp" alt="" loading="lazy" decoding="async"/><h3>AllThatFinder</h3><p>사진·영상·문서를 내용으로 찾습니다. 전부 폰 안에서 처리합니다</p><em>Google Play</em></a>
+        <a class="tile s3" style="--g:linear-gradient(160deg,#c23a1e,#3d1116 70%)" href="https://play.google.com/store/apps/details?id=kr.allthatai.allthatdetector" target="_blank" rel="noopener"><img class="ic" src="/media/icon-detector.webp" alt="" loading="lazy" decoding="async"/><h3>AllThatDetector</h3><p>스마트 안경·녹음기·이어폰이 내는 전파를 찾아 알려 줍니다</p><em>Google Play</em></a>
+        <a class="tile s3" style="--g:linear-gradient(160deg,#a9791f,#33240b 70%)" href="https://lolbutler.allthatai.kr" target="_blank" rel="noopener"><img class="ic" src="/media/icon-lol.webp" alt="" loading="lazy" decoding="async"/><h3>LoL Butler</h3><p>상대 팀 스펠과 궁극기 쿨타임을 대신 셉니다</p><em>웹에서 열기</em></a>
       </div>
     </section>
 
-    <section id="lab" class="wrap">
+    <section id="lab" class="wrap sec">
       <h2>연구와 준비 중인 작품</h2>
-      <div class="lab">
-        <a class="win" href="https://github.com/leelang7/LexPulse" target="_blank" rel="noopener"><img src="/thumbs/lexpulse.png" alt="" loading="lazy"/><div><span class="k">2026 공정거래 AI·데이터 활용 공모전 대상</span><h3>LexPulse</h3><p>공정거래위원회 의결서를 말로 물으면, 근거가 된 의결서와 함께 답하는 법률 AI입니다.</p></div></a>
-        <div class="list">
-          <a href="https://github.com/leelang7/AuraView" target="_blank" rel="noopener"><b>AuraView</b><span>내 눈에 가려진 위험을 다른 차의 시점으로 알려 주는 주행 보조</span></a>
-          <a href="https://leelang7.github.io/MetroEyes/" target="_blank" rel="noopener"><b>MetroEyes</b><span>지하철 칸별 혼잡도를 보여 주는 화면 데모</span></a>
-          <a href="https://github.com/leelang7/WageGuard" target="_blank" rel="noopener"><b>WageGuard</b><span>공공데이터로 임금체불 위험이 큰 사업장을 찾는 AI</span></a>
-        </div>
-      </div>
-      <div class="soon">
-        <a href="/ganghohaeng/"><img src="/thumbs/ganghohaeng.png" alt="" loading="lazy"/><div><b>강호행</b><span>무협 3D 모험 게임. 출시 준비 중</span></div></a>
-        <a href="/loldraft/"><img src="/media/soon-draft.webp" alt="" loading="lazy"/><div><b>롤 조합 분석기</b><span>밴픽을 돕는 윈도우 프로그램. 공개 준비 중</span></div></a>
+      <div class="grid">
+        <a class="tile p s5" href="/ganghohaeng/"><img class="ph" src="/media/gangho.webp" alt="강호행에서 검기를 쏘는 장면" loading="lazy" decoding="async"/><h3>강호행</h3><p>무협 3D 모험 게임. 출시 준비 중</p><em>미리 보기</em></a>
+        <a class="tile p s7" href="https://github.com/leelang7/LexPulse" target="_blank" rel="noopener"><img class="ph" src="/media/lexpulse.webp" alt="" loading="lazy" decoding="async"/><span class="aw">2026 공정거래 AI·데이터 활용 공모전 대상</span><h3>LexPulse</h3><p>공정거래위원회 의결서를 말로 물으면, 근거가 된 의결서와 함께 답하는 법률 AI입니다.</p></a>
+        <a class="tile p s3" href="https://github.com/leelang7/AuraView" target="_blank" rel="noopener"><img class="ph" src="/media/auraview-road.webp" alt="빗길 교차로에서 앞을 살피는 AuraView 화면" loading="lazy" decoding="async"/><h3>AuraView</h3><p>내 눈에 가려진 위험을 다른 차의 시점으로 알려 주는 주행 보조</p></a>
+        <a class="tile p s3" href="https://leelang7.github.io/MetroEyes/" target="_blank" rel="noopener"><img class="ph" src="/media/metro-crowd.webp" alt="지하철 칸별 혼잡도 화면" loading="lazy" decoding="async"/><h3>MetroEyes</h3><p>지하철 칸별 혼잡도를 보여 주는 화면 데모</p></a>
+        <a class="tile p s3" href="https://github.com/leelang7/WageGuard" target="_blank" rel="noopener"><img class="ph" src="/media/wageguard.webp" alt="" loading="lazy" decoding="async"/><h3>WageGuard</h3><p>공공데이터로 임금체불 위험이 큰 사업장을 찾는 AI</p></a>
+        <a class="tile p s3" href="/loldraft/"><img class="ph" src="/media/draft.webp" alt="밴픽 화면 위에 뜬 조합 분석기" loading="lazy" decoding="async"/><h3>롤 조합 분석기</h3><p>밴픽을 돕는 윈도우 프로그램. 공개 준비 중</p></a>
       </div>
     </section>
 
     <!-- 책은 탭에 숨기지 않고 맨 아래 선반에 세운다 -->
-    <section id="book" class="wrap">
+    <section id="book"><div class="wrap">
       <h2>All That AI 시리즈 책</h2>
-      <div class="books3">
-
-          <article class="bookcard">
-            <div class="bc-stand">
-              <a class="bc-cover" href="https://product.kyobobook.co.kr/detail/S000220109072" target="_blank" rel="noopener">
-                <img src="/book-cover.png" width="700" height="1050" loading="lazy"
-                     alt="테슬라처럼 만드는 비전 자율주행과 피지컬 AI — 이석창 지음, All That AI Vol.01"/>
-              </a>
-            </div>
-            <div class="bc-vol">All That AI · Vol.01</div>
-            <h3 class="bc-title">테슬라처럼 만드는<br>비전 자율주행과 피지컬 AI</h3>
-            <p class="bc-sub">카메라 한 대에서 Optimus 까지, 픽셀이 핸들이 되는 여정</p>
-            <div class="bc-cta">
-              <div class="buyrow">
-                <span class="fmt">종이책</span>
-                <a href="https://product.kyobobook.co.kr/detail/S000220109072" target="_blank" rel="noopener">교보문고</a>
-                <a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=393241466" target="_blank" rel="noopener">알라딘</a>
-                <a href="https://www.yes24.com/product/goods/189439522" target="_blank" rel="noopener">예스24</a>
-              </div>
-              <div class="buyrow">
-                <span class="fmt">전자책</span>
-                <a href="https://www.yes24.com/product/goods/188825042" target="_blank" rel="noopener">예스24</a>
-                <a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=393283355" target="_blank" rel="noopener">알라딘</a>
-                <a href="https://allthatai.upaper.kr/content/1214406" target="_blank" rel="noopener">유페이퍼</a>
-                <a href="https://bookk.co.kr/bookStore/69eb15e3ee2f092c79a5fc74" target="_blank" rel="noopener">부크크</a>
-              </div>
-              <div class="buyrow">
-                <span class="fmt">코드</span>
-                <a href="https://github.com/leelang7/physical-ai-book" target="_blank" rel="noopener">실습 코드</a>
-              </div>
-              <small class="bc-note">8부 30장 + 부록 4 · 840쪽 · 실습 코드·QR 동반</small>
-            </div>
-          </article>
-
-          <article class="bookcard">
-            <div class="bc-stand">
-              <a class="bc-cover" href="https://product.kyobobook.co.kr/detail/S000220782083" target="_blank" rel="noopener">
-                <img src="/book-cover-v2.jpg" width="717" height="1012" loading="lazy"
-                     alt="우리집 AI 의사·수의사·헬스코치 — 이석창 지음, All That AI Vol.02"/>
-              </a>
-            </div>
-            <div class="bc-vol">All That AI · Vol.02</div>
-            <h3 class="bc-title">우리집 AI<br>의사 · 수의사 · 헬스코치</h3>
-            <p class="bc-sub">병원 가기 전과 후, 집에서 묻고 판단하는 법</p>
-            <div class="bc-cta">
-              <div class="buyrow">
-                <span class="fmt">종이책</span>
-                <a href="https://product.kyobobook.co.kr/detail/S000220782083" target="_blank" rel="noopener">교보문고</a>
-                <a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=399482021" target="_blank" rel="noopener">알라딘</a>
-                <a href="https://www.yes24.com/product/goods/194522439" target="_blank" rel="noopener">예스24</a>
-              </div>
-              <div class="buyrow">
-                <span class="fmt">전자책</span>
-                <a href="https://www.yes24.com/product/goods/195217292" target="_blank" rel="noopener">예스24</a>
-                <a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=400883042" target="_blank" rel="noopener">알라딘</a>
-                <a href="https://bookk.co.kr/bookStore/6a5f2c2fdb03192a16a9fd5b" target="_blank" rel="noopener">부크크</a>
-              </div>
-              <small class="bc-note">종이책 43,400원 · 전자책 19,900원</small>
-            </div>
-          </article>
-
-          <article class="bookcard is-new">
-            <div class="bc-stand">
-              <a class="bc-cover" href="https://bookk.co.kr/bookStore/6aa11cf94b709dfd0a812330" target="_blank" rel="noopener">
-                <img src="/book-cover-v3.jpg" width="717" height="1012" loading="lazy"
-                     alt="AI 휴먼 해부학 — 이석창 지음, All That AI Vol.03"/>
-              </a>
-            </div>
-            <div class="bc-vol">All That AI · Vol.03 · 신간</div>
-            <h3 class="bc-title">AI 휴먼 해부학</h3>
-            <p class="bc-sub">얼굴 · 목소리 · 두뇌 · 기억, 네 층을 조립하고 실측하는 법</p>
-            <div class="bc-cta">
-              <div class="buyrow">
-                <span class="fmt">종이책</span>
-                <a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=402449110" target="_blank" rel="noopener">알라딘</a>
-                <a href="https://www.yes24.com/product/goods/196555788" target="_blank" rel="noopener">예스24</a>
-                <a href="https://bookk.co.kr/bookStore/6aa11cf94b709dfd0a812330" target="_blank" rel="noopener">부크크</a>
-              </div>
-              <div class="buyrow">
-                <span class="fmt">코드</span>
-                <a href="https://github.com/leelang7/talking-ai-human-book" target="_blank" rel="noopener">실습 코드</a>
-              </div>
-              <small class="bc-note">알라딘 · 예스24 유통 중 · 31,000원 (교보문고 입점 대기)</small>
-            </div>
-          </article></div>
-    </section>
+      <div class="books">
+        <article class="bk">
+          <a class="cv" href="https://product.kyobobook.co.kr/detail/S000220109072" target="_blank" rel="noopener"><img src="/media/book1.webp" width="640" height="931" loading="lazy" alt="테슬라처럼 만드는 비전 자율주행과 피지컬 AI — 이석창 지음, All That AI Vol.01"/></a>
+          <div class="hd"><span class="v">Vol.01</span><h3>테슬라처럼 만드는<br>비전 자율주행과 <span style="white-space:nowrap">피지컬 AI</span></h3><p>카메라 한 대에서 Optimus까지, 픽셀이 핸들이 되는 여정</p></div>
+          <div class="buy">
+            <span>종이책</span><div><a href="https://product.kyobobook.co.kr/detail/S000220109072" target="_blank" rel="noopener">교보문고</a><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=393241466" target="_blank" rel="noopener">알라딘</a><a href="https://www.yes24.com/product/goods/189439522" target="_blank" rel="noopener">예스24</a></div>
+            <span>전자책</span><div><a href="https://www.yes24.com/product/goods/188825042" target="_blank" rel="noopener">예스24</a><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=393283355" target="_blank" rel="noopener">알라딘</a><a href="https://allthatai.upaper.kr/content/1214406" target="_blank" rel="noopener">유페이퍼</a><a href="https://bookk.co.kr/bookStore/69eb15e3ee2f092c79a5fc74" target="_blank" rel="noopener">부크크</a></div>
+            <span>코드</span><div><a href="https://github.com/leelang7/physical-ai-book" target="_blank" rel="noopener">실습 코드</a></div>
+            <small>8부 30장 + 부록 4 · 840쪽 · 실습 코드·QR 동반</small>
+          </div>
+        </article>
+        <article class="bk">
+          <a class="cv" href="https://product.kyobobook.co.kr/detail/S000220782083" target="_blank" rel="noopener"><img src="/media/book2.webp" width="640" height="903" loading="lazy" alt="우리집 AI 의사·수의사·헬스코치 — 이석창 지음, All That AI Vol.02"/></a>
+          <div class="hd"><span class="v">Vol.02</span><h3>우리집 AI<br>의사 · 수의사 · 헬스코치</h3><p>병원 가기 전과 후, 집에서 묻고 판단하는 법</p></div>
+          <div class="buy">
+            <span>종이책</span><div><a href="https://product.kyobobook.co.kr/detail/S000220782083" target="_blank" rel="noopener">교보문고</a><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=399482021" target="_blank" rel="noopener">알라딘</a><a href="https://www.yes24.com/product/goods/194522439" target="_blank" rel="noopener">예스24</a></div>
+            <span>전자책</span><div><a href="https://www.yes24.com/product/goods/195217292" target="_blank" rel="noopener">예스24</a><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=400883042" target="_blank" rel="noopener">알라딘</a><a href="https://bookk.co.kr/bookStore/6a5f2c2fdb03192a16a9fd5b" target="_blank" rel="noopener">부크크</a></div>
+            <small>종이책 43,400원 · 전자책 19,900원</small>
+          </div>
+        </article>
+        <article class="bk">
+          <a class="cv" href="https://bookk.co.kr/bookStore/6aa11cf94b709dfd0a812330" target="_blank" rel="noopener"><img src="/media/book3.webp" width="640" height="903" loading="lazy" alt="AI 휴먼 해부학 — 이석창 지음, All That AI Vol.03"/></a>
+          <div class="hd"><span class="v">Vol.03 · 신간</span><h3>AI 휴먼 해부학</h3><p>얼굴 · 목소리 · 두뇌 · 기억, 네 층을 조립하고 실측하는 법</p></div>
+          <div class="buy">
+            <span>종이책</span><div><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=402449110" target="_blank" rel="noopener">알라딘</a><a href="https://www.yes24.com/product/goods/196555788" target="_blank" rel="noopener">예스24</a><a href="https://bookk.co.kr/bookStore/6aa11cf94b709dfd0a812330" target="_blank" rel="noopener">부크크</a></div>
+            <span>코드</span><div><a href="https://github.com/leelang7/talking-ai-human-book" target="_blank" rel="noopener">실습 코드</a></div>
+            <small>31,000원 · 교보문고 입점 대기</small>
+          </div>
+        </article>
+      </div>
+    </div></section>
   </main>
   <footer id="contact"><div class="wrap">
     <div class="top"><a href="mailto:leescvsir@gmail.com">leescvsir@gmail.com</a><a href="https://github.com/leelang7" target="_blank" rel="noopener">GitHub</a><a href="https://www.youtube.com/@allthathz" target="_blank" rel="noopener">AI 음악 채널 AllThatHz</a></div>
     <div class="biz">
-        <div><b>상호</b> 올댓에이아이(All That AI) &nbsp;·&nbsp; <b>대표</b> 이석창 &nbsp;·&nbsp; <b>사업자등록번호</b> 392-18-02668</div>
-        <div><b>통신판매업신고</b> 제2026-서울동대문-0933호</div>
-        <div><b>주소</b> 서울특별시 동대문구 왕산로 239, 7층 731호(청량리동, 힐스테이트청량리역)</div>
-        <div><b>고객센터</b> 010-4367-9283 &nbsp;·&nbsp; <b>이메일</b> <a href="mailto:leescvsir@gmail.com">leescvsir@gmail.com</a></div>
-      </div>
+      <div><b>상호</b> 올댓에이아이(All That AI) &nbsp;·&nbsp; <b>대표</b> 이석창 &nbsp;·&nbsp; <b>사업자등록번호</b> 392-18-02668</div>
+      <div><b>통신판매업신고</b> 제2026-서울동대문-0933호</div>
+      <div><b>주소</b> 서울특별시 동대문구 왕산로 239, 7층 731호(청량리동, 힐스테이트청량리역)</div>
+      <div><b>고객센터</b> 010-4367-9283 &nbsp;·&nbsp; <b>이메일</b> <a href="mailto:leescvsir@gmail.com">leescvsir@gmail.com</a></div>
+    </div>
     <div style="margin-top:14px">© 2026 AllThatAI</div>
   </div></footer>
   <script>
   (function(){
-    var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var still=matchMedia('(prefers-reduced-motion: reduce)').matches,$=function(i){return document.getElementById(i)};
     // 영상은 화면에 보일 때만 받고 돌린다
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting&&!still){if(!v.src)v.src=v.dataset.src;v.play().catch(function(){})}else v.pause()})},{threshold:.2});
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting&&!still){if(!v.src)v.src=v.dataset.src;v.play().catch(function(){})}else v.pause()})},{threshold:.15});
     document.querySelectorAll('video').forEach(function(v){io.observe(v)});
-    var tr=document.getElementById('showTrack'),box=document.getElementById('projects'),chips=[].slice.call(document.querySelectorAll('#chips button')),n=chips.length,cur=0,tm,st,auto=!still,seen=false;
+    // 첫 화면을 지나면 벽을 멈춘다
+    var cols=document.querySelectorAll('.wall .c');
+    new IntersectionObserver(function(e){cols.forEach(function(c){c.style.animationPlayState=e[0].isIntersecting?'running':'paused'})}).observe(document.querySelector('.hero'));
+    var hd=$('hd');function bar(){hd.classList.toggle('on',scrollY>40)}addEventListener('scroll',bar,{passive:true});bar();
+    var tr=$('showTrack'),box=$('projects'),chips=[].slice.call(document.querySelectorAll('#chips button')),n=chips.length,cur=0,tgt=-1,t0=0,tm,st,auto=!still,seen=false;
     function mark(i){cur=i;chips.forEach(function(c,k){c.classList.toggle('on',k===i);c.setAttribute('aria-current',k===i?'true':'false')});var p=chips[i].parentElement;if(p.scrollWidth>p.clientWidth)p.scrollTo({left:chips[i].offsetLeft-p.offsetLeft-12,behavior:'smooth'})}
-    function go(i){i=(i+n)%n;tr.scrollTo({left:i*tr.clientWidth,behavior:still?'auto':'smooth'});mark(i);arm()}
-    function arm(){clearTimeout(tm);if(auto&&seen&&!document.hidden)tm=setTimeout(function(){go(cur+1)},7000)}
-    function stop(){auto=false;clearTimeout(tm)} // 손대면 자동 넘김을 끝낸다
-    tr.addEventListener('scroll',function(){clearTimeout(st);st=setTimeout(function(){var i=Math.round(tr.scrollLeft/tr.clientWidth);if(i!==cur){mark(i);arm()}},90)},{passive:true});
+    function go(i){i=(i+n)%n;tgt=i;t0=Date.now();tr.scrollTo({left:i*tr.clientWidth,behavior:still?'auto':'smooth'});mark(i);arm()}
+    function arm(){clearTimeout(tm);if(auto&&seen&&!document.hidden)tm=setTimeout(function(){go(cur+1)},8000)}
+    function stop(){tgt=-1;auto=false;clearTimeout(tm)} // 손대면 자동 넘김을 끝낸다
+    // 단추로 넘기는 중에는 지나가는 작품을 고른 것으로 치지 않는다
+    function settle(){var i=Math.round(tr.scrollLeft/tr.clientWidth);if(tgt>=0&&i!==tgt&&Date.now()-t0<1500){st=setTimeout(settle,120);return}tgt=-1;if(i!==cur){mark(i);arm()}}
+    tr.addEventListener('scroll',function(){clearTimeout(st);st=setTimeout(settle,120)},{passive:true});
     chips.forEach(function(c,k){c.addEventListener('click',function(){stop();go(k)})});
     box.querySelector('.prev').addEventListener('click',function(){stop();go(cur-1)});box.querySelector('.next').addEventListener('click',function(){stop();go(cur+1)});
     tr.addEventListener('pointerdown',stop);tr.addEventListener('focusin',stop);
